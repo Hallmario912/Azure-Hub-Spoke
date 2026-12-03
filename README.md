@@ -11,11 +11,11 @@ I deployed two Azure virtual networks in East US 2 using Bicep. I reproduced one
 
 I deployed `main.bicep` with `connectSpoke=false`. The Bicep deployment succeeded, and Azure reported the hub-side peering as **Initiated**.
 
-![Stage 1 Bicep deployment succeeded](screenshots/01-stage-1-deployment.webp)
+![Stage 1 Bicep deployment succeeded] (screenshots/01-stage-1-deployment.webp)
 
-![Initial hub peering in the Azure portal](screenshots/02-portal-initiated.webp)
+![Initial hub peering in the Azure portal] (screenshots/02-portal-initiated.webp)
 
-![Azure CLI returned Initiated](screenshots/03-cli-initiated.webp)
+![Azure CLI returned Initiated] (screenshots/03-cli-initiated.webp)
 
 ![Hub peering detail showed Initiated and Remote sync required](screenshots/04-portal-initiated-detail.webp)
 
